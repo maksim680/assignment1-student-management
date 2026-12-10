@@ -92,7 +92,7 @@ javac src/*.java
 java -cp src Main
 ```
 
-The assignment's requested example commands are also applicable from the `src` directory:
+The assignment's example commands are also applicable from the `src` directory:
 
 ```bash
 cd src
@@ -100,71 +100,21 @@ javac *.java
 java Main
 ```
 
-## Example Program Workflow
-
-1. Enter the course name and instructor name.
-2. Enter the number of students.
-3. Enter each student's ID, name, major, GPA, and credit count.
-4. Review the list of students and the generated summaries.
-
-Example input:
-
-```text
-Enter course name: Introduction to Programming
-Enter instructor: Dr. Smith
-Enter number of students: 2
-
-Student 1
-id: 1001
-name: Alex
-major: Computer Science
-gpa: 3.8
-credits: 30
-
-Student 2
-id: 1002
-name: Jamie
-major: Mathematics
-gpa: 3.2
-credits: 24
-```
-
-Example output summary:
-
-```text
-Highest credit Student:
- id: 1001  name: Alex  major: Computer Science  gpa: 3.8  credits: 30
-
-Avg gpa: 3.5
-Top Student:
- id: 1001  name: Alex  major: Computer Science  gpa: 3.8  credits: 30
-Number of honored students: 1
-Total credits: 54
-```
-
 ## Screenshots
 
-Add screenshots of the actual program run to this section. The screenshots should clearly demonstrate successful student entry and the generated reports.
+The uploaded screenshots demonstrate successful program execution and student data entry for five students.
 
-### Program Input
+### Program Input — Students 1–3
 
-<!-- Replace this placeholder with an image from your repository, such as: -->
-<!-- ![Program input and student entry](screenshots/program-input.png) -->
+![Program input for students 1–3](docs/screenshots/1.svg)
 
-**Screenshot placeholder:** Enter the course name, instructor, and student details in the console.
+This screenshot shows the course name `Programming`, instructor `Max`, and the entry of Adel, Mark, and Ayaulym. Their GPAs and credit totals are entered and assigned to `Student` objects.
 
-### Program Output
+### Program Input — Students 4–5
 
-<!-- Replace this placeholder with an image from your repository, such as: -->
-<!-- ![Program output summary](screenshots/program-output.png) -->
+![Program input for students 4–5](docs/screenshots/2.svg)
 
-**Screenshot placeholder:** Display all students, the highest-credit student, average GPA, top student, honors count, and total credits.
-
-To add screenshots:
-
-1. Create a `screenshots` folder in the repository.
-2. Add `.png` or `.jpg` images of the program in action.
-3. Replace the placeholder lines above with Markdown image links.
+This screenshot shows the remaining two students, Paul and Jack. After all five students are entered, the program stores them in the `Course` object's `Student[]` array and calculates the requested summaries.
 
 ## Reflection
 
