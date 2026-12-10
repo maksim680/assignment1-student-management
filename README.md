@@ -104,17 +104,17 @@ java Main
 
 The uploaded screenshots demonstrate successful program execution and student data entry for five students.
 
-### Program Input — Students 1–5
+### Program Input — Students 1–3
 
 ![Program input for students 1–3](docs/screenshots/1.svg)
 
-This screenshot shows the course name `Programming`, instructor `Max`, and the entry of Adel, Mark, Ayaulym, Paul and Jack. Their GPAs and credit totals are entered and assigned to `Student` objects.
+This screenshot shows the course name `Programming`, instructor `Max`, and the entry of Adel, Mark, and Ayaulym. Their GPAs and credit totals are entered and assigned to `Student` objects.
 
-### Program Output
+### Program Input — Students 4–5
 
-![Program Output](docs/screenshots/2.svg)
+![Program input for students 4–5](docs/screenshots/2.svg)
 
-After all five students are entered, the program stores them in the `Course` object's `Student[]` array and calculates the requested summaries.
+This screenshot shows the remaining two students, Paul and Jack. After all five students are entered, the program stores them in the `Course` object's `Student[]` array and calculates the requested summaries.
 
 ## Reflection
 
