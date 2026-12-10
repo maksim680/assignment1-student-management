@@ -114,11 +114,11 @@ This screenshot shows the course name `Programming`, instructor `Max`, and the e
 
 ![Program input for students 4–5](docs/screenshots/2.svg)
 
-This screenshot shows the remaining two students, Paul and Jack. After all five students are entered, the program stores them in the `Course` object's `Student[]` array and calculates the requested summaries.
+This screenshot shows the remaining two students, Paul and Jack.
 
-### Program Output — Latest Screenshot
+### Program Output
 
-![Latest program output screenshot](docs/screenshots/3.png)
+![Program output screenshot](docs/screenshots/3.png)
 
 This screenshot shows the most recent program output and provides visual evidence of the application's functionality.
 
