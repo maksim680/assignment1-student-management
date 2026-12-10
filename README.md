@@ -116,6 +116,12 @@ This screenshot shows the course name `Programming`, instructor `Max`, and the e
 
 This screenshot shows the remaining two students, Paul and Jack. After all five students are entered, the program stores them in the `Course` object's `Student[]` array and calculates the requested summaries.
 
+### Program Output — Latest Screenshot
+
+![Latest program output screenshot](docs/screenshots/3.png)
+
+This screenshot shows the most recent program output and provides visual evidence of the application's functionality.
+
 ## Reflection
 
 Working on this project strengthened my understanding of object-oriented programming, especially encapsulation and composition. Creating private fields and using getters and setters taught me how to control access to object data, while the `Course` and `Student` classes showed how smaller objects can be combined into a more meaningful program structure. I also practiced arrays, loops, constructors, user input, and reporting values using readable object output.
